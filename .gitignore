@@ -1,0 +1,12 @@
+# Entorno virtual
+venv/
+.env
+__pycache__/
+*.pyc
+
+# Configuración
+*.log
+*.sqlite3
+
+# Migraciones automáticas (si quieres excluirlas al inicio)
+alembic/versions/*.py
